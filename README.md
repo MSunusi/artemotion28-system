@@ -58,8 +58,7 @@ holdout, so a model that does not help is simply left out.
 2. Press Ctrl+Shift+P → **Remote-SSH: Connect to Host…** → pick `arte-vm.us-central1-a.<project>`.
    A new window opens, running on the VM. The first connection takes a minute.
 3. File → Open Folder → your home folder (`/home/<you>`).
-4. Drag `artemotion_pipeline_v4.py`, `run_gcp.sh` and your Exp. 4 `ALL_RESULTS.zip` from your
-   computer into the VS Code Explorer. That uploads them.
+4. Drag `artemotion_pipeline.py`, `run_gcp.sh
 5. Terminal → New Terminal, then:
    ```bash
    nvidia-smi            # the GPU must be listed; if not, wait 2-3 minutes for the driver install
@@ -88,10 +87,6 @@ RESUME_ZIP=["/kaggle/input/<ds>/kaggle_v4.zip", "/kaggle/input/<ds>/gcp_v4.zip"]
 On GCP:
 `JOB_SET=merge RESUME_ZIP="kaggle_v4.zip,gcp_v4.zip" bash run_gcp.sh`.
 
-Submit `submissions/st1_dev_submission.zip`. Check that the log shows `"mm_pass": true`.
+ 
 
-## Evaluation phase (ST1 test from 17 January)
-
-Run the same three steps with `FINAL_MODE=True` and **without** the Exp. 4 zip. Everything must be
-retrained once on train + val. In this mode the `kaggle` job set also retrains the four encoders
-chosen in Exp. 4, so it has 7 jobs (about 4.5 h on T4 x2, within Kaggle's 12 h limit).
+ 
