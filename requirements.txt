@@ -1,0 +1,13 @@
+# Minimum versions the pipeline needs (tested with torch 2.9 / transformers 4.5x). A GPU is required.
+torch>=2.1
+transformers>=4.51        # 4.51+ is required for Qwen3
+peft>=0.10                # LoRA adapters for the LLM jobs
+accelerate>=0.26
+sentencepiece>=0.1.99     # XLM-R / AfroXLMR / mE5 tokenizers
+protobuf>=3.20
+numpy>=1.24
+pandas>=2.0
+scipy>=1.9                # binomtest for the decoy (McNemar) check
+scikit-learn>=1.2         # logistic regression, gradient-boosted trees, metrics
+pillow>=9.0               # image loading for CLIP / SigLIP
+matplotlib>=3.7           # make_figures.py

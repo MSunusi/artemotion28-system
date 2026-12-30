@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "ArtEmotion-28 System: Multilingual Encoder and LLM Ensembles with a Decoy-Safe Image Prior"
+type: software
+authors:
+  - family-names: Muhammad
+    given-names: Sunusi Ibrahim
+    email: sunusimuhammada@gmail.com
+repository-code: "https://github.com/MSunusi/artemotion28-system"
+url: "https://msunusi.github.io/artemotion28-system/"
+license: MIT
+keywords:
+  - SemEval-2027
+  - ArtEmotion-28
+  - multilingual emotion classification
+  - multimodal
+  - cross-cultural
+  - low-resource languages
+preferred-citation:
+  type: conference-paper
+  title: "s_gobir at SemEval-2027 Task 12: Multilingual Encoder and LLM Ensembles with a Decoy-Safe Image Prior for Cross-Cultural Art Emotion"
+  authors:
+    - family-names: Muhammad
+      given-names: Sunusi Ibrahim
+  collection-title: "Proceedings of the 21st International Workshop on Semantic Evaluation (SemEval-2027)"
+  year: 2027

@@ -1,4 +1,6 @@
-"""Regenerate the three data figures of the ArtEmotion-28 system paper.
+"""Author: Sunusi Ibrahim Muhammad (https://github.com/MSunusi) -- MIT License.
+
+Regenerate the data figures of the ArtEmotion-28 system paper.
 
 Usage:
     python make_figures.py --repo path/to/artemotion-28 \

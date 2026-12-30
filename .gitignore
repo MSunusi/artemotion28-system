@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Run outputs (large; keep out of git)
+arte_work/
+ALL_RESULTS*.zip
+submissions/
+*.pt
+*.safetensors
+*.npz
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
