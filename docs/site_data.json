@@ -1,0 +1,328 @@
+{
+ "cards": [
+  {
+   "file": "assets/art/p1.jpg",
+   "artist": "Alfred Sisley",
+   "title": "Flood at Port-Marly",
+   "year": "1876",
+   "n": 119,
+   "langs": 28,
+   "dist": {
+    "amusement": 0.059,
+    "anger": 0.0,
+    "awe": 0.168,
+    "contentment": 0.328,
+    "disgust": 0.025,
+    "excitement": 0.101,
+    "fear": 0.168,
+    "sadness": 0.151
+   },
+   "top": "contentment",
+   "pos": 0.655,
+   "most_pos": [
+    [
+     "Malay",
+     1.0
+    ],
+    [
+     "Igbo",
+     1.0
+    ],
+    [
+     "Hindi",
+     1.0
+    ]
+   ],
+   "least_pos": [
+    [
+     "Swahili",
+     0.0
+    ],
+    [
+     "Korean",
+     0.2
+    ],
+    [
+     "Setswana",
+     0.2
+    ]
+   ],
+   "en": "the pastoral feel of the watercolor is comforting",
+   "ha": [
+    "yadda karamin kwale-kwale yake iya zuwa har kofar gidan mutane zai rage musu wahara daukan kifi zuwa gida.",
+    "contentment"
+   ]
+  },
+  {
+   "file": "assets/art/p2.jpg",
+   "artist": "Caspar David Friedrich",
+   "title": "Clipping Iceberg",
+   "year": "early 19th c.",
+   "n": 101,
+   "langs": 25,
+   "dist": {
+    "amusement": 0.02,
+    "anger": 0.01,
+    "awe": 0.327,
+    "contentment": 0.228,
+    "disgust": 0.03,
+    "excitement": 0.05,
+    "fear": 0.238,
+    "sadness": 0.099
+   },
+   "top": "awe",
+   "pos": 0.624,
+   "most_pos": [
+    [
+     "Arabic",
+     1.0
+    ],
+    [
+     "Tagalog",
+     1.0
+    ],
+    [
+     "Vietnamese",
+     0.8
+    ]
+   ],
+   "least_pos": [
+    [
+     "Burmese",
+     0.2
+    ],
+    [
+     "IsiZulu",
+     0.4
+    ],
+    [
+     "Igbo",
+     0.6
+    ]
+   ],
+   "en": null,
+   "ha": [
+    "wannan sai kace katuwar kankara da futo a tsakiyar kogi.",
+    "awe"
+   ]
+  },
+  {
+   "file": "assets/art/p3.jpg",
+   "artist": "Francisco Goya",
+   "title": "Yard with Lunatics",
+   "year": "1794",
+   "n": 118,
+   "langs": 28,
+   "dist": {
+    "amusement": 0.059,
+    "anger": 0.068,
+    "awe": 0.119,
+    "contentment": 0.042,
+    "disgust": 0.22,
+    "excitement": 0.059,
+    "fear": 0.263,
+    "sadness": 0.169
+   },
+   "top": "fear",
+   "pos": 0.28,
+   "most_pos": [
+    [
+     "Yoruba",
+     0.6
+    ],
+    [
+     "Uzbek",
+     0.6
+    ],
+    [
+     "Burmese",
+     0.6
+    ]
+   ],
+   "least_pos": [
+    [
+     "Swahili",
+     0.0
+    ],
+    [
+     "Malay",
+     0.0
+    ],
+    [
+     "Vietnamese",
+     0.0
+    ]
+   ],
+   "en": "The dark shades make it look very creepy, it seems like they are trapped somewhere.",
+   "ha": [
+    "Hoton bai min kyau ba saboda tsiraici ya fita.",
+    "anger"
+   ]
+  },
+  {
+   "file": "assets/art/p4.jpg",
+   "artist": "Vincent van Gogh",
+   "title": "Portrait of Doctor Gachet",
+   "year": "1890",
+   "n": 118,
+   "langs": 28,
+   "dist": {
+    "amusement": 0.034,
+    "anger": 0.0,
+    "awe": 0.059,
+    "contentment": 0.068,
+    "disgust": 0.017,
+    "excitement": 0.017,
+    "fear": 0.034,
+    "sadness": 0.771
+   },
+   "top": "sadness",
+   "pos": 0.178,
+   "most_pos": [
+    [
+     "Yoruba",
+     0.4
+    ],
+    [
+     "IsiZulu",
+     0.4
+    ],
+    [
+     "Hausa",
+     0.2
+    ]
+   ],
+   "least_pos": [
+    [
+     "Chinese",
+     0.0
+    ],
+    [
+     "Korean",
+     0.0
+    ],
+    [
+     "Swahili",
+     0.0
+    ]
+   ],
+   "en": "His eyes seem to have such sadness in them.",
+   "ha": [
+    "Mutumin Yana cikin damuwa Amma yadda aka zana shi da Kuma kayan gabansan sunyi min ktau",
+    "awe"
+   ]
+  },
+  {
+   "file": "assets/art/p5.jpg",
+   "artist": "Peter Paul Rubens",
+   "title": "Music-Making Angels",
+   "year": "17th c.",
+   "n": 110,
+   "langs": 27,
+   "dist": {
+    "amusement": 0.155,
+    "anger": 0.018,
+    "awe": 0.182,
+    "contentment": 0.264,
+    "disgust": 0.027,
+    "excitement": 0.327,
+    "fear": 0.018,
+    "sadness": 0.009
+   },
+   "top": "excitement",
+   "pos": 0.927,
+   "most_pos": [
+    [
+     "Yoruba",
+     1.0
+    ],
+    [
+     "Vietnamese",
+     1.0
+    ],
+    [
+     "Uzbek",
+     1.0
+    ]
+   ],
+   "least_pos": [
+    [
+     "Hausa",
+     0.2
+    ],
+    [
+     "English",
+     0.8
+    ],
+    [
+     "Indonesian",
+     0.83
+    ]
+   ],
+   "en": "It's a little bit noisy, but boy does that sunshine feel good after a long winter!",
+   "ha": [
+    "banga dalilin da yasa zaa nuna mutane a tube ba kawai fitsara ce wannan.",
+    "anger"
+   ]
+  },
+  {
+   "file": "assets/art/p6.jpg",
+   "artist": "Eugène Delacroix",
+   "title": "Two Views of Souliot Costumes",
+   "year": "1825",
+   "n": 104,
+   "langs": 28,
+   "dist": {
+    "amusement": 0.337,
+    "anger": 0.0,
+    "awe": 0.106,
+    "contentment": 0.202,
+    "disgust": 0.038,
+    "excitement": 0.183,
+    "fear": 0.106,
+    "sadness": 0.029
+   },
+   "top": "amusement",
+   "pos": 0.827,
+   "most_pos": [
+    [
+     "Yoruba",
+     1.0
+    ],
+    [
+     "Swahili",
+     1.0
+    ],
+    [
+     "Arabic",
+     1.0
+    ]
+   ],
+   "least_pos": [
+    [
+     "Korean",
+     0.0
+    ],
+    [
+     "Malay",
+     0.6
+    ],
+    [
+     "Thai",
+     0.6
+    ]
+   ],
+   "en": "This person is period custome and ready to party, hilarious",
+   "ha": [
+    "Launin ruwan zinaren jikin kayan su ya haska kayan da kyau.",
+    "contentment"
+   ]
+  }
+ ],
+ "hero": {
+  "file": "assets/art/hero.jpg",
+  "artist": "Claude Monet",
+  "title": "Waterloo Bridge, Overcast Weather",
+  "year": "c. 1900"
+ }
+}

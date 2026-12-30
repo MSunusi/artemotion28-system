@@ -1,4 +1,7 @@
 # =====================================================================================
+#  Author: Sunusi Ibrahim Muhammad  (https://github.com/MSunusi)
+#  License: MIT -- see LICENSE.  Paper: HausaNLP at SemEval-2027 Task 12 (see README / CITATION.cff)
+# =====================================================================================
 #  ArtEmotion-28 (SemEval-2027 Task 12) -- COMPLETE PIPELINE v4 FOR ST1 + ST2 + ST3
 #  v4: (1) JOB_SET splits the ST1 training between machines that run AT THE SAME TIME:
 #          "kaggle" = more encoder members (T4), "gcp" = a LoRA-fine-tuned multilingual LLM (L4 / A100),
@@ -19,7 +22,7 @@
 #
 #  WHAT IT DOES (each STEP is marked below with a big banner):
 #   STEP 0  Config               -> the only place you need to edit
-#   STEP 1  Setup                -> clone your fork, check GPUs, check libraries
+#   STEP 1  Setup                -> clone the task data repository, check GPUs, check libraries
 #   STEP 2  Image features       -> CLIP ViT-L/14 (ours) + CLIP ViT-B/32 (baseline) for the 1,658 paintings
 #   STEP 3  ST1 TRAINING         -> full fine-tuning of 2 large multilingual encoders, ONE PER GPU, in parallel
 #                                   (runs in the background while STEP 4-5 run on the CPU)
@@ -44,7 +47,7 @@ def log(msg):
 # =====================================================================================
 ON_KAGGLE = Path("/kaggle/working").exists()
 CFG = dict(
-    REPO_URL="https://github.com/MSunusi/artemotion-28.git",      # your fork
+    REPO_URL="https://github.com/artemotion-28/artemotion-28.git",  # official task data (or your fork of it)
     WORK="/kaggle/working" if ON_KAGGLE else str(Path.cwd() / "arte_work"),   # everything saved here
     REPO_DIR="/tmp/artemotion-28",       # repo clone (kept out of the Kaggle output folder)
     FINAL_MODE=False,     # False = Development phase (train on train, report on val)

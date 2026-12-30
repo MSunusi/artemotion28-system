@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
+# Author: Sunusi Ibrahim Muhammad (https://github.com/MSunusi) -- MIT License
 # =====================================================================================
-#  ArtEmotion-28 on GCP -- the SAME file as on Kaggle (artemotion_pipeline_v4.py); only the settings differ.
+#  ArtEmotion-28 on GCP -- the SAME file as on Kaggle (artemotion_pipeline.py); only the settings differ.
 #  By default this VM trains the "gcp" job set (LoRA-fine-tuned LLMs) while Kaggle trains the "kaggle" set.
 #
 #    JOB_SET=gcp   bash run_gcp.sh                         # default: LLM jobs
@@ -42,5 +43,5 @@ print(json.dumps(cfg))
 EOF
 )
 echo "Config: $ARTE_CFG"
-python3 artemotion_pipeline_v4.py 2>&1 | tee "$WORK/pipeline.log"
+python3 artemotion_pipeline.py 2>&1 | tee "$WORK/pipeline.log"
 echo "Finished. Results: $WORK/ALL_RESULTS.zip   Submissions: $WORK/submissions/"
