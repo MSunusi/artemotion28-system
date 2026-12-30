@@ -127,15 +127,16 @@ python make_figures.py --repo path/to/artemotion-28 \
 
 ## Citation
 
-If you use this code, please cite:
+The paper describing this system is **under review** for SemEval-2027; its citation will be added here once it
+is published. Until then, if you use this code, please cite the repository:
 
 ```bibtex
-@inproceedings{muhammad-2027-artemotion,
-  title     = {s\_gobir at SemEval-2027 Task 12: Multilingual Encoder and LLM Ensembles
-               with a Decoy-Safe Image Prior for Cross-Cultural Art Emotion},
-  author    = {Muhammad, Sunusi Ibrahim},
-  booktitle = {Proceedings of the 21st International Workshop on Semantic Evaluation (SemEval-2027)},
-  year      = {2027}
+@software{muhammad_2026_artemotion28_system,
+  author = {Muhammad, Sunusi Ibrahim},
+  title  = {{ArtEmotion-28 System}: Multilingual Encoder and {LLM} Ensembles with a Decoy-Safe Image Prior},
+  year   = {2026},
+  url    = {https://github.com/MSunusi/artemotion28-system},
+  note   = {Code for a SemEval-2027 Task 12 submission}
 }
 ```
 

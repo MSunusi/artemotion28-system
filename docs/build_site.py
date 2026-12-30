@@ -206,12 +206,13 @@ footer .inner {{ max-width:1080px; margin:0 auto; }}
 
 <section id="citation">
   <h2>Citation</h2>
-  <pre>@inproceedings{{muhammad-2027-artemotion,
-  title     = {{s\\_gobir at SemEval-2027 Task 12: Multilingual Encoder and LLM Ensembles
-               with a Decoy-Safe Image Prior for Cross-Cultural Art Emotion}},
-  author    = {{Muhammad, Sunusi Ibrahim}},
-  booktitle = {{Proceedings of the 21st International Workshop on Semantic Evaluation (SemEval-2027)}},
-  year      = {{2027}}
+  <p class="lead">The paper describing this system is under review for SemEval-2027; its citation will appear here once it is published. Until then, please cite the code:</p>
+  <pre>@software{{muhammad_2026_artemotion28_system,
+  author = {{Muhammad, Sunusi Ibrahim}},
+  title  = {{{{ArtEmotion-28 System}}: Multilingual Encoder and {{LLM}} Ensembles with a Decoy-Safe Image Prior}},
+  year   = {{2026}},
+  url    = {{https://github.com/MSunusi/artemotion28-system}},
+  note   = {{Code for a SemEval-2027 Task 12 submission}}
 }}</pre>
 </section>
 
