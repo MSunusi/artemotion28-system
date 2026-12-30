@@ -131,7 +131,7 @@ If you use this code, please cite:
 
 ```bibtex
 @inproceedings{muhammad-2027-artemotion,
-  title     = {HausaNLP at SemEval-2027 Task 12: Multilingual Encoder and LLM Ensembles
+  title     = {s\_gobir at SemEval-2027 Task 12: Multilingual Encoder and LLM Ensembles
                with a Decoy-Safe Image Prior for Cross-Cultural Art Emotion},
   author    = {Muhammad, Sunusi Ibrahim},
   booktitle = {Proceedings of the 21st International Workshop on Semantic Evaluation (SemEval-2027)},

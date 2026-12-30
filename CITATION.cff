@@ -18,7 +18,7 @@ keywords:
   - low-resource languages
 preferred-citation:
   type: conference-paper
-  title: "HausaNLP at SemEval-2027 Task 12: Multilingual Encoder and LLM Ensembles with a Decoy-Safe Image Prior for Cross-Cultural Art Emotion"
+  title: "s_gobir at SemEval-2027 Task 12: Multilingual Encoder and LLM Ensembles with a Decoy-Safe Image Prior for Cross-Cultural Art Emotion"
   authors:
     - family-names: Muhammad
       given-names: Sunusi Ibrahim

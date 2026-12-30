@@ -1,6 +1,6 @@
 # =====================================================================================
 #  Author: Sunusi Ibrahim Muhammad  (https://github.com/MSunusi)
-#  License: MIT -- see LICENSE.  Paper: HausaNLP at SemEval-2027 Task 12 (see README / CITATION.cff)
+#  License: MIT -- see LICENSE.  Paper: s_gobir at SemEval-2027 Task 12 (see README / CITATION.cff)
 # =====================================================================================
 #  ArtEmotion-28 (SemEval-2027 Task 12) -- COMPLETE PIPELINE v4 FOR ST1 + ST2 + ST3
 #  v4: (1) JOB_SET splits the ST1 training between machines that run AT THE SAME TIME:
